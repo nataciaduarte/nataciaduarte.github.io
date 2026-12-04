@@ -87,7 +87,7 @@
 <header>
   <div class="wrap">
     <h1>Natácia Duarte</h1>
-    <div class="cargo">Estudante de Inteligência Artificial e Machine Learning</div>
+    <div class="cargo">Estudante de Inteligência Artificial e Machine Learning · Fundadora da Nexo IA</div>
     <p class="intro">Construo automações e agentes com apoio de IA para resolver problemas reais, começando pelos meus. Uso a IA para escrever código, mas o problema, as regras, os testes e a validação dos resultados são trabalho meu.</p>
     <div class="contatos">
       <a href="https://github.com/nataciaduarte">GitHub</a>
@@ -101,7 +101,52 @@
 
   <section>
     <h2>Projetos</h2>
-    <p class="lead">Três projetos publicados, cada um com o código aberto no GitHub.</p>
+    <p class="lead">Cinco projetos publicados, cada um com o código aberto no GitHub.</p>
+
+    <article class="projeto">
+      <h3>Estúdio Lumi Nails: agendamento online para estúdio de unhas</h3>
+      <div class="tags"><span>Next.js</span><span>TypeScript</span><span>Tailwind CSS</span><span>Supabase</span><span>Vercel</span></div>
+      <dl>
+        <div>
+          <dt>Problema</dt>
+          <dd>Por 9 anos tive meu próprio estúdio de unhas. Eu confirmava cada horário pelo WhatsApp, uma cliente por vez, respondia todos os dias as mesmas perguntas e, mais de uma vez, perdi cliente porque estava no meio de um atendimento e não conseguia responder.</dd>
+        </div>
+        <div>
+          <dt>Solução</dt>
+          <dd>Uma página onde a cliente vê os serviços com preço e duração e agenda sozinha nos horários livres, e um painel em que a profissional vê a agenda de hoje e de amanhã e confirma cada cliente pelo WhatsApp com a mensagem já pronta.</dd>
+        </div>
+        <div>
+          <dt>Destaque</dt>
+          <dd>Uma regra no banco de dados impede duas reservas no mesmo horário, mesmo que duas pessoas confirmem ao mesmo tempo. Os horários respeitam a duração de cada serviço e a pausa do almoço, e os agendamentos de teste são apagados automaticamente todo dia de madrugada.</dd>
+        </div>
+      </dl>
+      <img src="lumi-nails.jpg" alt="Página inicial do Estúdio Lumi Nails" loading="lazy">
+      <div class="links">
+        <a class="principal" href="https://lumi-nails-demo.vercel.app">Ver o projeto</a>
+        <a href="https://lumi-nails-demo.vercel.app/painel">Ver o painel da profissional</a>
+        <a href="https://github.com/nataciaduarte/lumi-nails-demo">Ver o código</a>
+      </div>
+      <p class="nota">Projeto demonstrativo da Nexo IA, com um estúdio fictício. Ao testar, use dados fictícios.</p>
+    </article>
+
+    <article class="projeto">
+      <h3>Site da Nexo IA</h3>
+      <div class="tags"><span>Next.js</span><span>React</span><span>TypeScript</span><span>Tailwind CSS</span><span>Vercel</span></div>
+      <dl>
+        <div>
+          <dt>Problema</dt>
+          <dd>Um dono de salão, de clínica ou de loja precisa entender em poucos segundos o que a Nexo faz, sem nenhuma palavra técnica.</dd>
+        </div>
+        <div>
+          <dt>Solução</dt>
+          <dd>Um site construído do zero, em que cada seção segue a mesma lógica: o problema que o negócio vive, a solução e o resultado. Cada alteração enviada ao GitHub vai para o ar sozinha, pela Vercel.</dd>
+        </div>
+      </dl>
+      <div class="links">
+        <a class="principal" href="https://nexo-ia-site.vercel.app">Abrir o site</a>
+        <a href="https://github.com/nataciaduarte/nexo-ia-site">Ver o código</a>
+      </div>
+    </article>
 
     <article class="projeto">
       <h3>Alerta diário de vagas com n8n e IA</h3>
